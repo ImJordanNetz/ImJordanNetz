@@ -14,3 +14,4 @@ Also, some hackathons are in here:
 
 - Snip: AI video editor (before there were 10000 of them)
 - AI Node to live in Texera
+- A real estate project to find your dream apartment/house within an area using only natural language.
